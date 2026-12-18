@@ -1,6 +1,11 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  RewriteRule ^about/?$ seo-route-about.html [L]
+  RewriteRule ^gallery/?$ seo-route-gallery.html [L]
+  RewriteRule ^services/?$ seo-route-services.html [L]
+  RewriteRule ^specs/?$ seo-route-specs.html [L]
+  RewriteRule ^contact/?$ seo-route-contact.html [L]
   # Missing scripts must return a real 404, never HTML.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^assets/ - [R=404,L]
